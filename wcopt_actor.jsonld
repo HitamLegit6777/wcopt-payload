@@ -1,12 +1,1 @@
-{
-  "@context": ["https://www.w3.org/ns/activitystreams","https://w3id.org/security/v1"],
-  "id": "https://gist.githubusercontent.com/HitamLegit6777/05b49ad107746cede6a050c2077872d2/raw/HEAD/actor.json",
-  "type": "Service",
-  "preferredUsername": "wcopt",
-  "inbox": "https://gist.githubusercontent.com/HitamLegit6777/05b49ad107746cede6a050c2077872d2/raw/HEAD/actor.json",
-  "publicKey": {
-    "id": "https://gist.githubusercontent.com/HitamLegit6777/05b49ad107746cede6a050c2077872d2/raw/HEAD/actor.json#main-key",
-    "owner": "https://gist.githubusercontent.com/HitamLegit6777/05b49ad107746cede6a050c2077872d2/raw/HEAD/actor.json",
-    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAif8bDXqFx8vIX03m4Y1r\nHHX0b1lqwXNRxSlWtxTIEMT8wgPaT0qnYIblM5TYqwtITA4v6d828kqpqvlr7GL8\ne4P0gKWsWawT5gREFzm1UXUBYd7dfhlw9XTge13TfOpPF3xFXKdMTm5qQhODmjl3\n+BnFCMm14Dey3CYnJo6egN1nzlPIiAFPCAqyVy386yiPqD5lF3Q64ohjz0gn833U\napfEjp3I8zzA9Ssw7r8X2mtkC4hm4YULsv7XNSC3TVzZBofTphHnqW9+/rtXb0xe\nsPpR8pn9neK9t1jYqksebTK52BJj4IcNb4OoPx7Gn9fp5nlWm6VHvrNyNaSFpR4I\nrQIDAQAB\n-----END PUBLIC KEY-----\n"
-  }
-}
+{"@context": ["https://www.w3.org/ns/activitystreams", "https://w3id.org/security/v1"], "id": "https://cdn.jsdelivr.net/gh/HitamLegit6777/wcopt-payload@main/wcopt_actor.jsonld", "type": "Service", "preferredUsername": "wcopt", "inbox": "https://cdn.jsdelivr.net/gh/HitamLegit6777/wcopt-payload@main/wcopt_actor.jsonld", "publicKey": {"id": "https://cdn.jsdelivr.net/gh/HitamLegit6777/wcopt-payload@main/wcopt_actor.jsonld#main-key", "owner": "https://cdn.jsdelivr.net/gh/HitamLegit6777/wcopt-payload@main/wcopt_actor.jsonld", "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAif8bDXqFx8vIX03m4Y1r\nHHX0b1lqwXNRxSlWtxTIEMT8wgPaT0qnYIblM5TYqwtITA4v6d828kqpqvlr7GL8\ne4P0gKWsWawT5gREFzm1UXUBYd7dfhlw9XTge13TfOpPF3xFXKdMTm5qQhODmjl3\n+BnFCMm14Dey3CYnJo6egN1nzlPIiAFPCAqyVy386yiPqD5lF3Q64ohjz0gn833U\napfEjp3I8zzA9Ssw7r8X2mtkC4hm4YULsv7XNSC3TVzZBofTphHnqW9+/rtXb0xe\nsPpR8pn9neK9t1jYqksebTK52BJj4IcNb4OoPx7Gn9fp5nlWm6VHvrNyNaSFpR4I\nrQIDAQAB\n-----END PUBLIC KEY-----\n"}}
